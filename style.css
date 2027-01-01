@@ -25,9 +25,14 @@
 }
 
 html, body {
+  width: 100%;
   max-width: 100%;
-  overflow-x: clip;
+  height: auto;
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
 }
+
 
 body {
   background-color: var(--brand-light);
