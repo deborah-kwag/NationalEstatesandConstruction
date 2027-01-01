@@ -12,28 +12,33 @@
   font-family: Popy;
   border-radius: 10px;
 }
+
 body {
   background-color: skyblue;
   color: rgb(0, 4, 53);
   line-height: normal;
 }
+
 /* Navigation Bar */
 .nav_bar {
   background-color: white;
   color: rgb(0, 4, 53);
-  height: 105px;
+  min-height: 105px;
   width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 2% 5%;
+  padding: 12px 5%;
   position: sticky;
   top: 0;
+  z-index: 1000; /* Keeps the white bar on top of photos and text while scrolling */
 }
 
 .nav-links {
   list-style: none;
   display: flex;
+  flex-wrap: wrap; /* Prevents links from overflowing off narrow phone screens */
+  justify-content: center;
 }
 
 .nav-links li {
@@ -51,6 +56,26 @@ body {
 .nav-links a:hover {
   color: yellow;
 }
+
+/* Mobile adjustments so the navbar doesn't take up half the phone screen */
+@media (max-width: 768px) {
+  .nav_bar {
+    flex-direction: column;
+    min-height: auto;
+    padding: 10px 16px;
+    gap: 8px;
+  }
+
+  .nav-links li {
+    padding: 6px 10px;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+  }
+}
+
+
 
 /* HOME PAGE */
 
