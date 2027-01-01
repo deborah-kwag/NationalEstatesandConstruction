@@ -1,5 +1,4 @@
-/* Reset and basic styles*/
-
+/* Reset and basic styles */
 @font-face {
   src: url(poppins/Poppins-Medium.ttf);
   font-family: Popy;
@@ -9,21 +8,26 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: Popy;
+  font-family: Popy, sans-serif;
   border-radius: 10px;
+}
+
+html, body {
+  max-width: 100%;
+  overflow-x: clip; /* Prevents accidental sideways scrolling without breaking sticky nav */
 }
 
 body {
   background-color: skyblue;
   color: rgb(0, 4, 53);
-  line-height: normal;
+  line-height: 1.5;
 }
 
 /* Navigation Bar */
 .nav_bar {
   background-color: white;
   color: rgb(0, 4, 53);
-  min-height: 105px;
+  min-height: 90px;
   width: 100%;
   display: flex;
   justify-content: space-between;
@@ -31,13 +35,15 @@ body {
   padding: 12px 5%;
   position: sticky;
   top: 0;
-  z-index: 1000; /* Keeps the white bar on top of photos and text while scrolling */
+  z-index: 1000;
+  border-radius: 0; /* Keeps top bar flush edge-to-edge while scrolling */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
 .nav-links {
   list-style: none;
   display: flex;
-  flex-wrap: wrap; /* Prevents links from overflowing off narrow phone screens */
+  flex-wrap: wrap;
   justify-content: center;
 }
 
@@ -54,60 +60,46 @@ body {
 }
 
 .nav-links a:hover {
-  color: yellow;
+  color: #d4af00; /* Slightly deeper gold so it stays readable against white */
 }
-
-/* Mobile adjustments so the navbar doesn't take up half the phone screen */
-@media (max-width: 768px) {
-  .nav_bar {
-    flex-direction: column;
-    min-height: auto;
-    padding: 10px 16px;
-    gap: 8px;
-  }
-
-  .nav-links li {
-    padding: 6px 10px;
-  }
-
-  .nav-links a {
-    font-size: 16px;
-  }
-}
-
-
 
 /* HOME PAGE */
 
 /* Hero Section */
-.hero .hero {
+.hero {
   color: rgb(0, 4, 53);
-  padding: 100px 100px;
+  padding: 100px 40px;
   text-align: center;
   display: flex;
+  flex-direction: column;
+  align-items: center;
   justify-content: center;
 }
+
 .hero_background {
   background-image: url(images/background.jpg);
   background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 0;
 }
+
 .hero h1 {
   font-size: 48px;
   margin-bottom: 20px;
   text-align: center;
-  padding: 20px 20px;
+  padding: 10px;
 }
+
 .hero p {
-  font-size: 30px;
+  font-size: 28px;
   margin-bottom: 30px;
   text-align: center;
-  padding: 5px 5px;
+  padding: 5px;
 }
+
 .hero a {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-  width: fit-content;
+  display: inline-block;
   background-color: yellow;
   color: blue;
   padding: 12px 25px;
@@ -116,16 +108,19 @@ body {
   border-radius: 5px;
   transition: background-color 0.3s;
 }
+
 .hero a:hover {
   background-color: yellowgreen;
 }
 
 /* Content Section */
 .content {
-  padding: 30px 10px;
+  padding: 40px 20px;
   text-align: center;
   background-color: white;
+  border-radius: 0;
 }
+
 .content h2 {
   color: rgb(0, 4, 53);
   margin-bottom: 20px;
@@ -135,40 +130,33 @@ body {
 .content p {
   max-width: 700px;
   margin: 0 auto;
-  font-size: 25px;
+  font-size: 22px;
 }
 
 .container {
   display: grid;
-  grid-template-columns: repeat(3, 1fr); /* 3 equal columns on desktop */
+  grid-template-columns: repeat(3, 1fr);
   background-color: rgb(0, 4, 53);
   padding: 30px;
   gap: 20px;
+  border-radius: 0;
 }
 
 .container div {
   background-color: white;
   border: 1px solid black;
-  padding: 10px;
-  font-size: 20px; /* Fixed: '20px 20px' was invalid CSS */
+  padding: 12px;
+  font-size: 20px;
   text-align: center;
 }
 
 .container img {
-  width: 100%;       /* Fills the card cleanly on any screen size */
-  height: 300px;     /* Keeps all three photos the same height */
-  object-fit: cover; /* Crops cleanly without stretching or squishing */
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
   display: block;
+  margin-bottom: 10px;
 }
-
-/* Stack into 1 column on phones and narrow tablets */
-@media (max-width: 768px) {
-  .container {
-    grid-template-columns: 1fr;
-    padding: 16px;
-  }
-}
-
 
 /* ABOUT PAGE */
 
@@ -177,34 +165,36 @@ body {
   background: rgb(0, 4, 53);
   color: white;
   text-align: center;
-  padding: 25px 25px;
+  padding: 30px 20px;
+  border-radius: 0;
 }
+
 .integrity h2 {
-  font-size: 48px;
-  margin-bottom: 20px;
-  text-align: center;
-  padding: 2px 2px;
+  font-size: 42px;
+  margin-bottom: 15px;
 }
+
 .integrity p {
   font-size: 20px;
-  margin-bottom: 0;
-  text-align: center;
-  padding: 5px 5px;
+  max-width: 800px;
+  margin: 0 auto;
 }
 
 /* About Section */
 .about {
-  padding: 60px 20px;
+  padding: 50px 20px;
   text-align: center;
   background-color: white;
+  border-radius: 0;
 }
+
 .about h2 {
   color: rgb(0, 4, 53);
   margin-bottom: 20px;
 }
 
 .about p {
-  max-width: 100%;
+  max-width: 850px;
   margin: 0 auto;
   font-size: 18px;
 }
@@ -215,25 +205,27 @@ body {
   color: white;
   padding: 40px 20px;
   text-align: center;
+  border-radius: 0;
 }
+
 .team-section h1 {
   font-size: 38px;
   margin-bottom: 20px;
-  text-align: center;
 }
 
 .team-container {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 30px;
+  gap: 25px;
   margin-top: 30px;
 }
 
 .team-card {
   background: white;
   color: rgb(0, 4, 53);
-  width: 280px;
+  width: 100%;
+  max-width: 280px;
   padding: 20px;
   border-radius: 12px;
   text-align: center;
@@ -247,6 +239,7 @@ body {
 .team-card img {
   width: 120px;
   height: 120px;
+  object-fit: cover;
   border-radius: 50%;
   margin-bottom: 15px;
 }
@@ -271,15 +264,17 @@ body {
 
 .start {
   color: rgb(0, 4, 53);
-  padding: 30px;
+  padding: 30px 20px;
 }
+
 .start h1 {
   text-align: center;
 }
+
 .start p {
   text-align: center;
   padding-bottom: 20px;
-  font-size: 25px;
+  font-size: 24px;
 }
 
 /* Main Grid Containers */
@@ -288,7 +283,7 @@ body {
   background-color: rgb(0, 4, 53);
   color: white;
   display: grid;
-  gap: 20px; /* Adds clean spacing between cards */
+  gap: 20px;
   padding: 20px;
   margin: 15px;
   justify-items: center;
@@ -309,14 +304,15 @@ body {
   width: 100%;
   max-width: 300px;
   height: auto;
-  aspect-ratio: 1 / 1; /* Keeps images square on all screen sizes */
-  object-fit: cover;   /* Prevents image stretching */
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
   border-radius: 10px;
 }
 
 .grid_container_mesa h2 {
   text-align: left;
 }
+
 .grid_container_mesa p {
   padding-bottom: 20px;
   padding-right: 10px;
@@ -355,99 +351,74 @@ label {
   background-color: yellow;
   color: rgb(0, 4, 53);
   margin-top: 12px;
-  border-radius: 2px;
-  font-size: 20px;
-  padding: 2px 12px;
+  border-radius: 4px;
+  font-size: 18px;
+  padding: 4px 14px;
 }
-
-/* Tablet View (2 columns) */
-@media (max-width: 1024px) {
-  .grid_container_mesa,
-  .grid_container_add {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-/* Phone View (1 stacked column) */
-@media (max-width: 650px) {
-  .start {
-    padding: 15px;
-  }
-  .start p {
-    font-size: 18px;
-  }
-  .grid_container_mesa,
-  .grid_container_add {
-    grid-template-columns: 1fr;
-    margin: 10px;
-    padding: 15px;
-  }
-}
-
 
 /* CONTACT US PAGE */
 
-/* Message Section */
 .message {
   background: skyblue;
   color: rgb(0, 4, 53);
-  padding: 5px 5px;
-  align-items: center;
-}
-.message h1 {
-  font-size: 48px;
-  margin-bottom: 20px;
-  text-align: center;
-  padding: 20px 20px;
-}
-
-.message h3 {
-  font-size: 30px;
-  margin-bottom: 0px;
-  text-align: center;
-  padding: 2px 2px;
-}
-
-.message p {
-  font-size: 20px;
-  margin-bottom: 0;
-  text-align: no;
   padding: 20px;
 }
 
-/* Contact Section */
-* {
-  box-sizing: border-box;
+.message h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  text-align: center;
 }
+
+.message h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.message p {
+  font-size: 18px;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
 .container_C {
   display: flex;
-  align-items: center;
+  align-items: stretch;
   justify-content: center;
   background-color: rgb(0, 4, 53);
-  padding: 30px 30px;
+  padding: 30px 20px;
   gap: 20px;
+  border-radius: 0;
 }
+
 .container_C div {
   background-color: white;
   border: 1px solid black;
-  padding: 10px;
-  font-size: 20px 20px;
+  padding: 20px;
+  font-size: 18px;
+  flex: 1;
+  max-width: 500px;
 }
 
-label1 {
+label1, .label1 {
   background-color: rgb(0, 4, 53);
   color: white;
+  padding: 2px 6px;
 }
+
 input[type="text"],
+input[type="email"],
 select,
 textarea {
   width: 100%;
-  padding: 6px;
+  padding: 10px;
   border: 1px solid black;
   border-radius: 4px;
-  box-sizing: border-box;
   margin-top: 6px;
-  margin-bottom: 6px;
+  margin-bottom: 12px;
+  font-size: 16px; /* Prevents iOS Safari from auto-zooming in when typing */
 }
 
 input[type="submit"] {
@@ -455,11 +426,15 @@ input[type="submit"] {
   color: black;
   padding: 12px 20px;
   border: none;
+  border-radius: 5px;
   cursor: pointer;
+  font-size: 16px;
+  width: 100%;
 }
 
 input[type="submit"]:hover {
   background-color: blue;
+  color: white;
 }
 
 .map {
@@ -467,15 +442,18 @@ input[type="submit"]:hover {
   align-items: center;
   justify-content: center;
   flex-direction: column;
+  padding: 20px;
 }
+
 .map h3 {
-  margin-bottom: 20px;
+  margin-bottom: 15px;
   margin-top: 10px;
+  text-align: center;
 }
 
 iframe {
   width: 80%;
-  height: 500px;
+  height: 400px;
   filter: invert(100%);
 }
 
@@ -487,3 +465,83 @@ footer {
   margin-top: 40px;
   font-size: 14px;
 }
+
+/* =========================================
+   RESPONSIVE BREAKPOINTS (TABLET & PHONE)
+   ========================================= */
+
+/* Tablet View */
+@media (max-width: 1024px) {
+  .grid_container_mesa,
+  .grid_container_add {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Phone View */
+@media (max-width: 768px) {
+  .nav_bar {
+    flex-direction: column;
+    min-height: auto;
+    padding: 10px 16px;
+    gap: 8px;
+  }
+
+  .nav-links li {
+    padding: 6px 10px;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+  }
+
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .hero h1,
+  .integrity h2,
+  .message h1 {
+    font-size: 30px;
+  }
+
+  .hero p,
+  .content p,
+  .start p {
+    font-size: 18px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .container_C {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 15px;
+  }
+
+  .container_C div {
+    width: 100%;
+  }
+
+  iframe {
+    width: 100%;
+    height: 300px;
+  }
+}
+
+@media (max-width: 650px) {
+  .start {
+    padding: 15px;
+  }
+
+  .grid_container_mesa,
+  .grid_container_add {
+    grid-template-columns: 1fr;
+    margin: 10px;
+    padding: 15px;
+  }
+}
+
