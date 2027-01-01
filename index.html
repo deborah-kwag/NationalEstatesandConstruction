@@ -1,16 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>National Estates And Construction Company Limited | Design, Construction, Real Estate</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>National Estates And Construction Company Limited | Design, Construction, Real Estate</title>
 </head>
+  <a
+    href="https://wa.me"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with us on WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" width="24" height="24" fill="currentColor" aria-hidden="true">
+      <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.46 1.71 6.404L3.1 29.02l6.784-1.78a12.74 12.74 0 0 0 6.12 1.56h.006c7.058 0 12.796-5.74 12.796-12.8 0-3.42-1.332-6.634-3.75-9.052A12.716 12.716 0 0 0 16.004 3.2zm0 23.436h-.004a10.61 10.61 0 0 1-5.41-1.482l-.388-.23-4.026 1.056 1.074-3.926-.252-.402a10.587 10.587 0 0 1-1.628-5.652c0-5.864 4.772-10.636 10.638-10.636 2.84 0 5.51 1.108 7.518 3.116a10.567 10.567 0 0 1 3.112 7.524c0 5.866-4.772 10.632-10.636 10.632zm5.834-7.964c-.32-.16-1.892-.934-2.186-1.04-.292-.106-.506-.16-.72.16-.212.32-.824 1.04-1.01 1.254-.186.212-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.896-1.778-2.216-.186-.32-.02-.492.14-.652.144-.144.32-.372.48-.56.16-.186.212-.32.32-.532.106-.212.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.612-.01c-.212 0-.56.08-.852.4-.292.32-1.118 1.092-1.118 2.664s1.144 3.09 1.304 3.304c.16.212 2.252 3.438 5.456 4.822.762.328 1.356.524 1.82.672.766.244 1.462.21 2.012.128.614-.092 1.892-.774 2.158-1.52.266-.746.266-1.386.186-1.52-.08-.132-.292-.212-.612-.372z"/>
+    </svg>
+    <span>Chat with us</span>
+  </a>
+
 <body>
-  <!-- Navigation -->
+
+  <!-- Navigation with Hamburger Menu -->
   <nav class="nav_bar">
-    <div class="logo"><img src="images/Company_Logo.png" alt="" width="200" height="90"></div>
-  
+    <a href="index.html" class="logo">
+      <img src="images/Company_Logo.png" alt="National Estates And Construction Company Limited">
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
     <ul class="nav-links" id="nav-links">
       <li><a href="index.html">Home</a></li>
       <li><a href="about.html">About</a></li>
@@ -19,36 +41,92 @@
     </ul>
   </nav>
 
-  <!-- Hero Section -->
-  <div class="hero_background">
-    <section class="hero">
-    <h1>Design. Build. Deliver.</h1>
-    <p>Providing innovative and sustainable solutions across infrastructure, construction, design and real estate.</p>
-    <a href="services.html">Explore Our Services</a>
-   </section>
-  </div>
+  <!-- Top Hero Carousel -->
+  <section class="carousel">
+    <div class="slides" id="slides">
+      <div class="slide" style="background-image: url('images/background.jpg');">
+        <div class="slide-overlay">
+          <h1>Design. Build. Deliver.</h1>
+          <p>Providing innovative and sustainable solutions across infrastructure, construction, design and real estate.</p>
+          <a href="services.html" class="btn-primary">Explore Our Services</a>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('images/709173.jpg');">
+        <div class="slide-overlay">
+          <h1>Building Design & Construction</h1>
+          <p>Delivering durable residential, commercial, and civil engineering excellence.</p>
+          <a href="services.html" class="btn-primary">View Projects</a>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('images/realestate photo.jpg');">
+        <div class="slide-overlay">
+          <h1>Real Estate & Project Management</h1>
+          <p>On-time execution and high-value property development built to last.</p>
+          <a href="contact.html" class="btn-primary">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-btn prev" id="prevBtn" aria-label="Previous Slide">&#10094;</button>
+    <button class="carousel-btn next" id="nextBtn" aria-label="Next Slide">&#10095;</button>
+    <div class="carousel-dots" id="carouselDots"></div>
+  </section>
 
   <!-- Content Section -->
-   <div>
-     <section class="content">
-       <h2>SECTORS</h2>
-         <P>Trust us to deliver in the following industries</P>
+  <section class="content">
+    <h2>SECTORS</h2>
+    <p>Trust us to deliver in the following industries</p>
+  </section>
 
-      <div class="container">
-        <div><img src="images/709173.jpg" alt=""><p>Building Design & Construction</p></div>
-        <div><img src="images/project management photo.jpg" alt=""><p>Construction Project Management</p></div>
-        <div><img src="images/realestate photo.jpg" alt=""><p>Real Estate</p></div>
+  <div class="container">
+    <div>
+      <img src="images/709173.jpg" alt="Building Design and Construction">
+      <p>Building Design & Construction</p>
+    </div>
+    <div>
+      <img src="images/project management photo.jpg" alt="Construction Project Management">
+      <p>Construction Project Management</p>
+    </div>
+    <div>
+      <img src="images/realestate photo.jpg" alt="Real Estate">
+      <p>Real Estate</p>
+    </div>
+  </div>
+
+    <!-- Centered Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>National Estates &amp; Construction</h4>
+        <p>Design. Build. Deliver. Innovative and sustainable solutions across infrastructure, construction, and real estate.</p>
       </div>
-     </section>     
-        
-   </div>
 
-  <!-- Footer -->
-  <footer>
-    <p> Contact us on +256786341895 / +256778022147</p>
-      <P><a href="mailto:nationalestatesconstruction@gmail.com">nationalestatesconstruction@gmail.com</a></P>
-    <p>&copy; National Estates And Construction Company Limited. All rights reserved.</p>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p><a href="tel:+256786341895">+256 786 341 895</a></p>
+        <p><a href="tel:+256778022147">+256 778 022 147</a></p>
+        <p><a href="mailto:nationalestatesconstruction@gmail.com">nationalestatesconstruction@gmail.com</a></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2027 National Estates And Construction Company Limited. All rights reserved.</p>
+    </div>
   </footer>
-  
+
+
+  <script src="script.js"></script>
 </body>
 </html>
