@@ -31,6 +31,8 @@ html, body {
   overflow-x: hidden;
   overflow-y: auto;
   -webkit-overflow-scrolling: touch;
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
 
 
@@ -862,6 +864,113 @@ footer {
     display: none;
   }
 }
+
+/* =========================================
+   ONGOING PROJECTS SECTION (ON INDEX PAGE)
+   ========================================= */
+.projects-section {
+  background-color: var(--brand-dark);
+  padding: 45px 5%;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.project-card {
+  background-color: var(--white);
+  color: var(--brand-dark);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-img-wrap {
+  position: relative;
+  width: 100%;
+  height: 230px;
+}
+
+.project-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.project-badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.project-badge.ongoing {
+  background-color: var(--brand-blue);
+  color: var(--white);
+  border: 1px solid var(--white);
+}
+
+.project-body {
+  padding: 22px;
+  text-align: left;
+  flex: 1;
+}
+
+.project-category {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--brand-blue);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.project-body h3 {
+  font-size: 20px;
+  color: var(--brand-dark);
+  margin-bottom: 6px;
+}
+
+.project-location {
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--brand-blue);
+  margin-bottom: 10px;
+}
+
+.project-desc {
+  font-size: 15px;
+  color: var(--brand-dark);
+  opacity: 0.9;
+}
+
+@media (max-width: 900px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 
 /* =========================================
    RESPONSIVE BREAKPOINTS (TABLET & PHONE)
